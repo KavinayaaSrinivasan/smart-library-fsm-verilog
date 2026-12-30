@@ -173,14 +173,13 @@ The Simulation folder also contains the behavioural waveform configuration file.
 ## 13. RTL Schematic View
 
 The RTL schematic illustrates the hardware structure generated from the Verilog design and shows the internal logic connections.
-
-![RTL Schematic](Image/Schematic.png)
+![RTL Schematic](Image/Schematic)
 
 ## 14. I/O Ports Declaration
 
 The following image shows the input and output port declarations of the Smart Library FSM design in Vivado.
 
-![I/O Ports Declaration](Image/IO%20Ports%20Declaration.png)
+![I/O Ports Declaration](Image/IO%20Ports%20Declaration)
 
 ## 15. FPGA Pin Assignment
 
@@ -212,8 +211,7 @@ The clock period is defined as 10 ns in the XDC file.
 ```tcl
 create_clock -period 10.000 -name sys_clk [get_ports {clk}]
 ```
-
-`Image/Design%20Timing%20Constraints.png`
+![Design Timing Constraints](Image/Design%20Timing%20Constraints)
 
 ### Timing Summary
 
@@ -238,7 +236,6 @@ The Vivado Power Summary provides the estimated power analysis of the implemente
 
 The resource utilisation report shows the FPGA hardware resources consumed by the Smart Library FSM design.
 ![Resource Utilization](Image/Resource%20Utilization.jpeg)
-
 ## 19. Project File Structure
 
 The project is organised into separate folders for source code, simulation, constraints and implementation screenshots.
@@ -267,7 +264,7 @@ The design is implemented on the RealDigital Boolean FPGA Development Board usin
 6. Bitstream generation.
 7. FPGA programming and hardware verification.
 
-![FPGA Implementation](Image/FPGA%20Implementation.png)
+![FPGA Implementation](Image/FPGA%20Implementation)
 
 **FPGA Device:** Spartan-7 XC7S50
 **Development Board:** RealDigital Boolean Board

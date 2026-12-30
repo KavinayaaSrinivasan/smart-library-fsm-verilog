@@ -497,6 +497,7 @@ The design was simulated using Xilinx Vivado and implemented on the RealDigital 
 ## 23. Author
 
 **Kavinayaa S**
+
 Electronics and Communication Engineering
 Bannari Amman Institute of Technology
 
@@ -504,4 +505,5 @@ Bannari Amman Institute of Technology
 - LinkedIn: www\.linkedin.com/in/kavinayaa-srinivasan-7a2411381
 
 **Project:** Smart Library Book Issuing and Return Management System Using FSM
+
 **Year:** 2026

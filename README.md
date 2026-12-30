@@ -158,7 +158,7 @@ The testbench generates the clock signal, applies reset and provides different b
 
 Behavioural simulation is performed using Xilinx Vivado.
 
-![Behavioural Simulation](https://raw.githubusercontent.com/KavinayaaSrinivasan/smart-library-fsm-verilog/main/Image/Simulation.jpeg)
+![Behavioural Simulation](https://github.com/KavinayaaSrinivasan/smart-library-fsm-verilog/raw/refs/heads/main/Image/Simulation.jpeg)
 
 The following operations are verified:
 

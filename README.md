@@ -14,7 +14,7 @@ It supports successful book issuing, book returning, book availability tracking 
 
 The design is simulated using Xilinx Vivado and implemented on the RealDigital Boolean FPGA Development Board.
 
-`Image/Boolean%20Board.jpeg`
+![RealDigital Boolean FPGA Board](Image/Boolean%20Board.jpeg)
 
 ## 2. Problem Statement
 
@@ -125,7 +125,7 @@ The library management controller consists of eight states.
 
 The following diagram represents the state transitions of the Smart Library FSM.
 
-`Image/fsm%20state%20diagram.png`
+![FSM State Diagram](Image/fsm%20state%20diagram.png)
 
 ## 10. RTL Design Code
 
@@ -158,7 +158,7 @@ The testbench generates the clock signal, applies reset and provides different b
 
 Behavioural simulation is performed using Xilinx Vivado.
 
-`Image/Simulation.jpeg`
+![Behavioural Simulation](Image/Simulation.jpeg)
 
 The following operations are verified:
 
@@ -174,13 +174,13 @@ The Simulation folder also contains the behavioural waveform configuration file.
 
 The RTL schematic illustrates the hardware structure generated from the Verilog design and shows the internal logic connections.
 
-`Image/Schematic.png`
+![RTL Schematic](Image/Schematic.png)
 
 ## 14. I/O Ports Declaration
 
 The following image shows the input and output port declarations of the Smart Library FSM design in Vivado.
 
-`Image/IO%20Ports%20Declaration.png`
+![I/O Ports Declaration](Image/IO%20Ports%20Declaration.png)
 
 ## 15. FPGA Pin Assignment
 
@@ -232,19 +232,18 @@ create_clock -period 10.000 -name sys_clk [get_ports {clk}]
 
 The Vivado Power Summary provides the estimated power analysis of the implemented FPGA design.
 
-`Image/Power%20Summary.jpeg`
+![Power Summary](Image/Power%20Summary.jpeg)
 
 ## 18. Resource Utilization
 
 The resource utilisation report shows the FPGA hardware resources consumed by the Smart Library FSM design.
-
-`Image/Resource%20Utilization.jpeg`
+![Resource Utilization](Image/Resource%20Utilization.jpeg)
 
 ## 19. Project File Structure
 
 The project is organised into separate folders for source code, simulation, constraints and implementation screenshots.
 
-`Image/File%20Structure.png`
+![Project File Structure](Image/File%20Structure.png)
 
 ### Repository Organisation
 
@@ -268,7 +267,7 @@ The design is implemented on the RealDigital Boolean FPGA Development Board usin
 6. Bitstream generation.
 7. FPGA programming and hardware verification.
 
-`Image/FPGA%20Implementation.png`
+![FPGA Implementation](Image/FPGA%20Implementation.png)
 
 **FPGA Device:** Spartan-7 XC7S50
 **Development Board:** RealDigital Boolean Board
